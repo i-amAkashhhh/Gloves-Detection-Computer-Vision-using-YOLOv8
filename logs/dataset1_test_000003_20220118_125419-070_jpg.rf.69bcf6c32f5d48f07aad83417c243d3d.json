@@ -1,0 +1,7 @@
+{
+  "filename": "dataset1_test_000003_20220118_125419-070_jpg.rf.69bcf6c32f5d48f07aad83417c243d3d.jpg",
+  "detections": [
+    {"label":"gloved_hand","confidence":0.844414,"bbox":[304,915,446,1047]},
+    {"label":"gloved_hand","confidence":0.825382,"bbox":[450,920,564,1094]}
+  ]
+}

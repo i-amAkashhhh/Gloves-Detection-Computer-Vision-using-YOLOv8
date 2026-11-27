@@ -1,0 +1,8 @@
+path: /mnt/c/Users/hp/Downloads/glove_detection_assessment_starter/datasets/gloves_merged
+train: train/images
+val: valid/images
+test: test/images
+nc: 2
+names:
+  0: gloved_hand
+  1: bare_hand
